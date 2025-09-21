@@ -1,14 +1,14 @@
-// Array que vai armazenar os usuários
+
 let usuarios = [];
 
-// Função C - Create
+
 function criarUsuario(id, nome, email) {
     const usuario = { id, nome, email };
     usuarios.push(usuario);
     return usuario;
 }
 
-// Função R - Read
+
 function listarUsuarios() {
     return usuarios;
 }
@@ -17,7 +17,7 @@ function buscarUsuarioPorId(id) {
     return usuarios.find(u => u.id === id);
 }
 
-// Função U - Update
+
 function atualizarUsuario(id, novoNome, novoEmail) {
     const usuario = usuarios.find(u => u.id === id);
     if (usuario) {
@@ -29,7 +29,7 @@ function atualizarUsuario(id, novoNome, novoEmail) {
     }
 }
 
-// Função D - Delete
+
 function deletarUsuario(id) {
     const index = usuarios.findIndex(u => u.id === id);
     if (index !== -1) {
@@ -39,7 +39,7 @@ function deletarUsuario(id) {
     }
 }
 
-// ===== TESTE =====
+
 criarUsuario(1, "Alexandre", "alex@mail.com");
 criarUsuario(2, "Maria", "maria@mail.com");
 
